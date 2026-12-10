@@ -1,6 +1,8 @@
 # REGISTRO_CALIFICACIONES
 Nombre: Marlon de la cruz
+
 Matricula: 2024-2910
+
 Docente: Gamalier reyes
 
 Descripcion:
